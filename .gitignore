@@ -27,17 +27,18 @@ share/python-wheels/
 MANIFEST
 
 # Virtual Environments
-.venv
+.venv/
+venv/
+env/
 .env
-.env.local
+.env.*
+!.env.example
 
 # Django
 *.sqlite3
 db.sqlite3
-# Note: staticfiles/ and media/ are NOT ignored - they need to be deployed
-# If using cloud storage, uncomment these lines:
-# /staticfiles/
-# /media/
+staticfiles/
+media/
 local_settings.py
 
 # IDE
@@ -51,6 +52,7 @@ local_settings.py
 # OS
 Thumbs.db
 .DS_Store
+Desktop.ini
 
 # Testing
 .pytest_cache/
